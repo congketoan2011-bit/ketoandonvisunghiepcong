@@ -1,0 +1,19 @@
+@media screen{
+  :root{--teal:#146b62;--blue:#197f74;--ink:#18343e;--line:#dce5e7;--bg:#f2f6f7}
+  body{font-family:"Segoe UI",system-ui,Arial,sans-serif;background:#f2f6f7;color:#172f3b}
+  body>header{background:linear-gradient(112deg,#173f49,#216c66);padding:23px 30px;border-bottom:1px solid #214f53}
+  body>header a{color:#d4f3e9}
+  .shell .side{background:linear-gradient(160deg,#123943,#102f39)}
+  .shell .top{border-bottom:1px solid #dce5e7}
+  .panel,.metric,.stats>div,#configuration,#entry,main>section{border-radius:12px}
+  .panel,.metric,#configuration,#entry{box-shadow:0 4px 14px #12394307}
+  .metric,.stats>div{border:1px solid #dce7e5}
+  .stats>div{background:#fff;border-left:4px solid #278a78}
+  button.primary,nav button.active{background:#176f64;border-color:#176f64}
+  button,input,select,textarea{border-radius:7px}
+  button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d7ad62;outline-offset:2px}
+  .notice{border-radius:9px}
+  th{background:#eaf2f1}
+  .scroll{border-radius:8px}
+}
+@media screen and (max-width:600px){body>header{padding:18px 16px}main{padding:16px}}
